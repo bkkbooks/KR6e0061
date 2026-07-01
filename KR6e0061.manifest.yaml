@@ -1,0 +1,42 @@
+canonical_identifier: bkk:krp/KR6e0061/v1
+canonical_location: https://kanripo.org/bkk/KR6e0061/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 十地義記卷第一
+  identifiers:
+    alt_id:
+    - T85n2758
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2758.xml
+    old_id: T85n2758
+  edition:
+    short: bkk
+editions:
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6e0061_000.yaml, hash: 'sha256:6f8e26db2cc716f690a13f7e2b7ca026c008a039bc1b18ae13e74b063ed5311f'}
+  - {seq: 1, filename: KR6e0061_001.yaml, hash: 'sha256:822f027029c4428781f7ba0286b045d31b8884517a60148a2524f24451248c42'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6e0061_001.markers.yaml, hash: 'sha256:e815b58485f32021489dd64b276a3abdc7e024ea5fc3811aa12945a36e0c865e'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6e0061_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 5088
+  label: 十地義記卷第一
+  type: juan
+  level: 1
+hash: sha256:87b995fd55b264416c827b4eae522a736ff41f3dfea42b3cd859168d4ca08e99
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

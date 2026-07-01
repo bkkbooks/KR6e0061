@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6e0061/T/v1
+canonical_location: https://kanripo.org/bkk/KR6e0061/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 十地義記卷第一
+  identifiers:
+    krp: KR6e0061
+    cbeta: T85n2758
+    cbeta_old_id: T85n2758
+    authorityid: CA0004777
+    json_key: T2758
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T85/T85n2758.xml
+    old_id: T85n2758
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6e0061_000-T.yaml, hash: 'sha256:6f8e26db2cc716f690a13f7e2b7ca026c008a039bc1b18ae13e74b063ed5311f'}
+  - {seq: 1, filename: KR6e0061_001-T.yaml, hash: 'sha256:ac7ee79108180869b772eee322f05acbd35040f2d10b22569e0bfe3691506fe2'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6e0061_000-T.markers.yaml, hash: 'sha256:3fd25156d19087d2b848b5a70e0770880d18fc085e049cba1f2747dc3a81b613'}
+  - {seq: 1, role: markers, filename: assets/KR6e0061_001-T.markers.yaml, hash: 'sha256:d39c804d50ccae6799e11ab5d8a480b19f179f2e74ac7b7d5dcc0cd6f4c92b4c'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6e0061_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 5088
+  label: 十地義記卷第一
+  type: juan
+  level: 1
+hash: sha256:5c39b87af71f4c211ef2ccbaec808540d461d3d4fadd4ff5250281d625a1f6d4
