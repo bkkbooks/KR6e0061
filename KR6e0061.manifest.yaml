@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6e0061/v1
 canonical_location: https://kanripo.org/bkk/KR6e0061/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 十地義記卷第一
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6e0061_000.yaml, hash: 'sha256:6f8e26db2cc716f690a13f7e2b7ca026c008a039bc1b18ae13e74b063ed5311f'}
-  - {seq: 1, filename: KR6e0061_001.yaml, hash: 'sha256:ac7ee79108180869b772eee322f05acbd35040f2d10b22569e0bfe3691506fe2'}
+  - {seq: 1, filename: KR6e0061_001.yaml, hash: 'sha256:c845bf5cb41648ecce61f47035d207fefdc5e1eab1a0dfff903f315cf22c6bef'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6e0061_000.markers.yaml, hash: 'sha256:74d6a2bba7c3c641f3c776df59209162faf127b9943e074e9fe94c9611f67d6a'}
-  - {seq: 1, role: markers, filename: assets/KR6e0061_001.markers.yaml, hash: 'sha256:51e532cab9386b97497bcb9c55a55f12c085769ff994d1f42aa7f270435f2367'}
+  - {seq: 1, role: markers, filename: assets/KR6e0061_001.markers.yaml, hash: 'sha256:d2cce0b69a58fce2e8ce1008121cdea72868504dbb7ada07a16af37a7a066c5c'}
 table_of_contents:
 - ref:
     seq: 1
@@ -37,4 +37,7 @@ table_of_contents:
   label: 十地義記卷第一
   type: juan
   level: 1
-hash: sha256:79968a727556d9748aa2585df09b378bf94f736fdfad73f9fb255f4af7389a35
+hash: sha256:ad1987aee762fc3a466d164c562972336f4682f732d425f721b5695c470a0b09
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
